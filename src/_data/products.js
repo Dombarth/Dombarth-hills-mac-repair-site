@@ -383,14 +383,15 @@ const products = [
     price: 249,
     title: "MacBook Logic Board Repair Sydney: Chip-Level Fix From $249",
     description: "MacBook logic board repair from $249 in Sydney's Hills District. We fix the failed chip, not swap the board, so your files stay. Won't turn on, won't charge, no picture.",
-    h1: "MacBook Logic Board Repair in Sydney's Hills District",
+    h1: "MacBook Air and Pro Logic Board Repair in Sydney",
     card: "Won't turn on, won't charge, no picture. Fixed at chip level.",
     tldr: [
-      "<strong>From $249.</strong> We fix the failed part on the board. We don't swap the whole board.",
+      "<strong>MacBook logic board repair from $249</strong>, at our workshop in Sydney's Hills District. We fix the failed part on the board. We don't swap the whole board.",
+      "<strong>15 years of board work.</strong> Other repair shops send us the boards they cannot fix.",
       "Real jobs: a dead MacBook Pro 13\" M1 fixed for <strong>$490</strong>, and dead USB-C ports on a MacBook Pro 16\" fixed for <strong>$580</strong>. Much lower than a new board from Apple.",
       "On 2018+ and M1-and-newer Macs, <strong>a new board erases your files. A repair keeps them.</strong>",
       "We fix Macs that won't turn on, won't charge, have dead ports or no picture.",
-      "Most jobs take <strong>2 to 7 days</strong>."
+      "Most jobs take <strong>2 to 7 days</strong>. Too far to drop it off? <a href=\"/mail-in-mac-repair/\">Post it in from anywhere in Australia</a>."
     ],
     turnaround: "2 to 7 days",
     signs: [
@@ -404,10 +405,17 @@ const products = [
       "Inspection under a microscope",
       "Power readings to find the shorted or dead part",
       "Circuit diagrams and board maps to trace the fault",
-      "The failed chip or part replaced, then a full test"
+      "The failed chip or part replaced, then a full test",
+      "Where the fault needs it: ultrasonic cleaning after a spill, reballing, trace and pad repair, or a T2 or DFU revive",
+      "All board work done in our own workshop by Denutchie, who has 15 years of board work behind him. See <a href=\"/mac-micro-soldering-sydney/\">Mac micro soldering</a>."
     ],
     priceRows: [
-      ["Logic board repair, our workshop", "From $249"],
+      ["Logic board repair, one fault: no power, not charging, backlight, USB-C controller, trace or pad repair", "From $249"],
+      ["T2 or DFU revive or restore", "From $150"],
+      ["Ultrasonic clean after a spill", "From $150"],
+      ["Data off a dead board", "From $299"],
+      ["Reballing", "From $549"],
+      ["iMac or Mac mini logic board repair", "From $449"],
       ["Real job: MacBook Pro 13\" M1, completely dead", "$490"],
       ["Real job: MacBook Pro 16\" M1 Max, won't charge", "$550"],
       ["Real job: MacBook Pro 16\" 2019, dead USB-C ports", "$580"],
@@ -432,7 +440,10 @@ const products = [
       ["Can a MacBook logic board be repaired?", "Often, yes. Most dead boards have one or a few failed parts, like a power chip or a port controller. We find the failed part and replace it."],
       ["Will I lose my files?", "Not with a repair. With a new board, yes, on 2018+ and M1-and-newer Macs, because the storage is locked to the original board."],
       ["Is it worth repairing an old MacBook's board?", "We tell you after we test it. If the repair costs more than the Mac is worth, we say so, and we can still try to save your files."],
-      ["How long does a logic board repair take?", "Usually 2 to 7 days, depending on the fault and parts."]
+      ["How long does a logic board repair take?", "Usually 2 to 7 days, depending on the fault and parts."],
+      ["Do you do micro soldering on MacBook logic boards?", "Yes. It is what a board repair is: the failed chip is replaced under a microscope. We also do reballing, trace and pad repair and ultrasonic cleaning after a spill. See <a href=\"/mac-micro-soldering-sydney/\">Mac micro soldering in Sydney</a>."],
+      ["Can I post my MacBook to you?", "Yes, from anywhere in Australia. Ring 02 4509 9248 first for the address and a job number. See <a href=\"/mail-in-mac-repair/\">mail-in MacBook repair</a>."],
+      ["Do other repair shops send you boards?", "Yes. Other repair shops send us the Mac boards they cannot fix."]
     ],
     cases: caseList(["macbook-pro-m1-2020-no-power-pmic-repair", "macbook-pro-16-2019-liquid-damage-usb-c-repair", "macbook-pro-15-2019-kernel-panic-gpu-repair", "imac-21-2017-gpu-failure-logic-board-repair"]),
     related: ["macbook-water-damage-repair", "macbook-charging-port-repair", "macbook-data-recovery"]
