@@ -1,0 +1,121 @@
+---
+layout: base
+pagination:
+  data: guides
+  size: 1
+  alias: g
+permalink: "{{ g.slug }}/index.html"
+eleventyComputed:
+  title: "{{ g.title | safe }}"
+  description: "{{ g.description | safe }}"
+fullBleed: true
+---
+{% set url = "https://www.hillsmacrepair.com.au/" + g.slug + "/" %}
+<section class="product-hero">
+  <div class="wrap">
+    <nav class="breadcrumb" aria-label="Breadcrumb"><a href="/">Home</a> › <a href="/shop/">Repairs</a> › <span>{{ g.name }}</span></nav>
+    <div class="ph-grid">
+      <div class="ph-main">
+        <span class="eyebrow">MacBook fault guide · Hills Mac Repair</span>
+        <h1>{{ g.h1 }}</h1>
+        <div class="tldr" role="note" aria-label="Quick answer">
+          <span class="tldr-label">TL;DR</span>
+          <ul>
+            {% for t in g.tldr %}<li>{{ t | safe }}</li>{% endfor %}
+          </ul>
+        </div>
+      </div>
+      <aside class="ph-buy" aria-label="Price and booking">
+        <p class="ph-from">If it needs a repair, from</p>
+        <p class="ph-price">${{ g.price }}</p>
+        <p class="ph-note">Final price confirmed before any work starts.</p>
+        <a class="btn large block" href="/pages/booking/">Book a repair</a>
+        <a class="btn large ghost block" href="tel:0245099248">Call 02 4509 9248</a>
+        <ul class="ph-facts">
+          <li><strong>Hands-on check:</strong> $150, free if you go ahead</li>
+          <li><strong>Warranty:</strong> 12 months on new parts</li>
+          <li><strong>Free phone estimate</strong></li>
+        </ul>
+      </aside>
+    </div>
+  </div>
+</section>
+
+<div class="wrap product-body">
+
+  <section class="pb-section" id="checks">
+    <h2>{{ g.checksTitle }}</h2>
+    <p><strong>{{ g.checksLead }}</strong></p>
+    <ol>
+      {% for s in g.steps %}<li><strong>{{ s[0] }}.</strong> {{ s[1] | safe }}</li>
+      {% endfor %}
+    </ol>
+    <p class="fine">{{ g.source | safe }}</p>
+  </section>
+
+  <section class="pb-section" id="tells">
+    <h2>What it does tells you where to look</h2>
+    <table class="data-table"><thead><tr><th>What the Mac does</th><th>Likely cause</th><th>What to do</th></tr></thead><tbody>
+      {% for r in g.tells %}<tr><td>{{ r[0] | safe }}</td><td>{{ r[1] | safe }}</td><td>{{ r[2] | safe }}</td></tr>
+      {% endfor %}
+    </tbody></table>
+  </section>
+
+  <section class="pb-section" id="board">
+    <h2>{{ g.boardTitle }}</h2>
+    {% for para in g.board %}<p>{{ para | safe }}</p>
+    {% endfor %}
+    <p>The board work is done by Denutchie, who has 15 years of board work behind him. See <a href="/mac-micro-soldering-sydney/">Mac micro soldering in Sydney</a>.</p>
+    <div class="case-cards">
+      {% for c in g.cases %}
+      <a class="case-card" href="/repair-case-studies/{{ c.slug }}/"><span class="tag">Case study</span><span class="cc-label-text">{{ c.label }}</span><span class="go">Read the job →</span></a>
+      {% endfor %}
+    </div>
+  </section>
+
+  <section class="pb-section" id="stop">
+    <h2>When to stop and bring it in</h2>
+    <p><strong>Stop trying fixes and ring us if any of these is true.</strong></p>
+    <ul class="check-list">
+      {% for s in g.stop %}<li>{{ s | safe }}</li>{% endfor %}
+    </ul>
+    <p>Drop-off is at our Hills District workshop, by appointment. Too far away? <a href="/mail-in-mac-repair/">Post it in from anywhere in Australia</a>.</p>
+  </section>
+
+  <section class="pb-section" id="price">
+    <h2>What the repair costs</h2>
+    <table class="data-table price-table">
+      <tbody>
+        {% for row in g.priceRows %}<tr><td>{{ row[0] | safe }}</td><td class="num">{{ row[1] | safe }}</td></tr>{% endfor %}
+      </tbody>
+    </table>
+    <p class="fine">Real job prices are what those customers paid at our workshop. Your price depends on the fault. We confirm it before any work starts.</p>
+  </section>
+
+  <section class="pb-section" id="faq">
+    <h2>Questions people ask</h2>
+    <div class="faq">
+      {% for f in g.faqs %}
+      <details{% if loop.first %} open{% endif %}><summary>{{ f[0] }}</summary><p>{{ f[1] | safe }}</p></details>
+      {% endfor %}
+    </div>
+  </section>
+
+  <div class="cta-box" style="text-align:center">
+    <h2>Get a price in one call</h2>
+    <p>Have your Mac's model ready. It is under the Apple menu, in About This Mac.</p>
+    <p style="display:flex;flex-wrap:wrap;gap:12px;justify-content:center;margin:0">
+      <a class="btn large light" href="tel:0245099248">Call 02 4509 9248</a>
+      <a class="btn large ghost" href="/pages/booking/">Book a repair</a>
+    </p>
+  </div>
+</div>
+
+<script type="application/ld+json">
+{"@context":"https://schema.org","@graph":[
+{"@type":"Article","@id":"{{ url }}#article","headline":{{ g.h1 | dump | safe }},"description":{{ g.description | dump | safe }},"mainEntityOfPage":"{{ url }}","datePublished":"2026-12-22","dateModified":"2026-12-22","author":{"@type":"Organization","@id":"https://www.hillsmacrepair.com.au/#business","name":"Hills Mac Repair"},"publisher":{"@type":"Organization","@id":"https://www.hillsmacrepair.com.au/#business","name":"Hills Mac Repair"}},
+{"@type":"HowTo","name":{{ g.h1 | dump | safe }},"step":[{% for s in g.steps %}{"@type":"HowToStep","position":{{ loop.index }},"name":{{ s[0] | dump | safe }},"text":{{ s[1] | striptags | dump | safe }}}{% if not loop.last %},{% endif %}{% endfor %}]},
+{"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Home","item":"https://www.hillsmacrepair.com.au/"},{"@type":"ListItem","position":2,"name":"Repairs","item":"https://www.hillsmacrepair.com.au/shop/"},{"@type":"ListItem","position":3,"name":{{ g.name | dump | safe }},"item":"{{ url }}"}]},
+{"@type":"FAQPage","mainEntity":[{% for f in g.faqs %}{"@type":"Question","name":{{ f[0] | dump | safe }},"acceptedAnswer":{"@type":"Answer","text":{{ f[1] | striptags | dump | safe }}}}{% if not loop.last %},{% endif %}{% endfor %}]}
+]}
+</script>

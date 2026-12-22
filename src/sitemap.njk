@@ -13,6 +13,10 @@ eleventyExcludeFromCollections: true
   {%- endfor %}
   <url><loc>{{ base }}/mac-micro-soldering-sydney/</loc><lastmod>2026-12-22</lastmod></url>
   <url><loc>{{ base }}/mail-in-mac-repair/</loc><lastmod>2026-12-22</lastmod></url>
+  <url><loc>{{ base }}/trade-mac-board-repair/</loc><lastmod>2026-12-22</lastmod></url>
+  {%- for g in guides %}
+  <url><loc>{{ base }}/{{ g.slug }}/</loc><lastmod>2026-12-22</lastmod></url>
+  {%- endfor %}
   <url><loc>{{ base }}/imac-upgrades/</loc><lastmod>{{ today }}</lastmod></url>
   <url><loc>{{ base }}/suburbs/</loc><lastmod>{{ today }}</lastmod></url>
   {%- for suburb in suburbsList %}

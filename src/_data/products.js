@@ -448,6 +448,66 @@ const products = [
     cases: caseList(["macbook-pro-m1-2020-no-power-pmic-repair", "macbook-pro-16-2019-liquid-damage-usb-c-repair", "macbook-pro-15-2019-kernel-panic-gpu-repair", "imac-21-2017-gpu-failure-logic-board-repair"]),
     related: ["macbook-water-damage-repair", "macbook-charging-port-repair", "macbook-data-recovery"]
   },
+  {
+    slug: "imac-mac-mini-logic-board-repair",
+    name: "iMac & Mac mini Board Repair",
+    short: "iMac Board",
+    category: "iMac",
+    icon: ICONS.imac,
+    price: 449,
+    title: "iMac Logic Board Repair Sydney: Chip-Level, Mac mini Too",
+    description: "iMac logic board repair in Sydney from $449, and Mac mini boards too. The failed chip is replaced, not the whole board. 15 years of board work.",
+    h1: "iMac and Mac mini Logic Board Repair in Sydney",
+    card: "iMac or Mac mini dead, no picture or lines on screen. Fixed at chip level.",
+    tldr: [
+      "<strong>iMac logic board repair in Sydney, from $449.</strong> Mac mini boards too. We fix the failed part on the board. We don't swap the whole board.",
+      "Real job: an iMac 21.5\" 2017 with a graphics fault, fixed on the board for <strong>$450</strong>.",
+      "Not every dead iMac has a board fault. One iMac 24\" M1 with power cuts turned out to be the power supply. We test before we quote.",
+      "<strong>15 years of board work.</strong> Other repair shops send us the boards they cannot fix.",
+      "Most jobs take <strong>2 to 7 days</strong>. A Mac mini can be <a href=\"/mail-in-mac-repair/\">posted in</a>. For an iMac, ring first."
+    ],
+    turnaround: "2 to 7 days",
+    signs: [
+      "The iMac or Mac mini is dead. No light, no sound, no fan.",
+      "Lines, blocks or no picture on an iMac.",
+      "A black screen on an iMac that is still running.",
+      "It restarts or freezes at random.",
+      "It died after a power cut or a spill."
+    ],
+    includes: [
+      "The power supply and screen checked first, so you don't pay for a board repair you don't need",
+      "Inspection under a microscope",
+      "Power readings to find the shorted or dead part",
+      "The failed chip or part replaced, then a full test",
+      "All board work done in our own workshop by Denutchie, who has 15 years of board work behind him. See <a href=\"/mac-micro-soldering-sydney/\">Mac micro soldering</a>."
+    ],
+    priceRows: [
+      ["iMac or Mac mini logic board repair", "From $449"],
+      ["Real job: iMac 21.5\" 2017, graphics fault on the board", "$450"],
+      ["Hands-on check", "$150, free if you go ahead"]
+    ],
+    priceNote: "The real job price is what that customer paid at our workshop. Your price depends on the fault. We confirm it before any work starts.",
+    asset: {
+      title: "Common iMac and Mac mini faults, and where they come from",
+      html: `<table class="data-table"><thead><tr><th>What it does</th><th>Usual cause</th><th>Real job</th></tr></thead><tbody>
+<tr><td>Lines, blocks or no picture</td><td>Graphics fault on the board</td><td><a href="/repair-case-studies/imac-21-2017-gpu-failure-logic-board-repair/">iMac 21.5" 2017</a></td></tr>
+<tr><td>Black screen, iMac still running</td><td>Backlight fault, not the panel</td><td><a href="/repair-case-studies/imac-27-2015-backlight-failure-repair/">iMac 27" 2015</a></td></tr>
+<tr><td>Power cuts out</td><td>Often the power supply, not the board</td><td><a href="/repair-case-studies/imac-24-m1-2021-power-supply-failure/">iMac 24" M1</a></td></tr>
+<tr><td>Completely dead Mac mini</td><td>A power fault on the board</td><td></td></tr>
+</tbody></table>`
+    },
+    models: ["iMac 21.5\" and 27\", Intel", "iMac 24\", M1 and newer", "Mac mini, Intel", "Mac mini, M1 and newer"],
+    faqs: [
+      ["How much does iMac logic board repair cost in Sydney?", "From $449 at our workshop. One iMac 21.5\" 2017 with a graphics fault was fixed on the board for $450. The hands-on check is $150 and it is free if you go ahead."],
+      ["How much does Apple charge to replace a logic board?", "Apple quotes each job, and it replaces the whole board. We repair the failed part on the board you already have."],
+      ["Can an iMac logic board be repaired?", "Often, yes. Most dead boards have one or a few failed parts. We find the failed part and replace it."],
+      ["Do you repair Mac mini logic boards?", "Yes, Intel and M1 and newer. A Mac mini can be posted in from anywhere in Australia. Ring 02 4509 9248 first."],
+      ["Is it the logic board or the power supply?", "We check before we quote. One iMac 24\" M1 that kept cutting out had a failed power supply, not a board fault."],
+      ["Will I lose my files?", "Not with a repair. On older Intel iMacs the drive is separate from the board. On M1 and newer, the storage is locked to the original board, so a repair keeps your files and a new board does not."]
+    ],
+    cases: caseList(["imac-21-2017-gpu-failure-logic-board-repair", "imac-27-2015-backlight-failure-repair", "imac-24-m1-2021-power-supply-failure"]),
+    related: ["macbook-logic-board-repair", "macbook-data-recovery", "macbook-water-damage-repair"]
+  },
 
   // ───────────────────────── 7. Water damage (custom page: product-water-damage.njk)
   {
