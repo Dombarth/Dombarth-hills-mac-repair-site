@@ -339,7 +339,7 @@ const products = [
     ],
     priceRows: [
       ["Data recovery, our workshop", "From $199"],
-      ["Board repair needed to reach the files", "<a href=\"/product/macbook-logic-board-repair/\">From $249</a>"],
+      ["Data off a dead board: the board is repaired far enough to copy your files", "From $299"],
       ["Hands-on check", "$150, free if you go ahead"]
     ],
     priceNote: "We tell you what is possible and what it costs before we start.",
@@ -366,7 +366,8 @@ const products = [
       ["I erased my Mac's drive by mistake. Can you get the files back?", "Sometimes, but SSDs clear deleted data quickly, so the chances are lower than with old hard drives. Stop using the Mac straight away and call us."],
       ["How do I get files off a Mac with a broken screen?", "If the Mac still runs, we can use an external display or connect it to another Mac and copy the files. A broken screen does not mean lost files."],
       ["Does Apple recover data?", "Apple fixes hardware. It may replace the board or storage, and that erases your files on newer Macs. Get your files out first."],
-      ["How much does data recovery cost?", "From $199. If the board needs repair to reach your files, board repair starts from $249. We give you the price before we start."]
+      ["How much does data recovery cost?", "From $199. If the Mac is dead and the board has to be repaired to reach your files, data off a dead board is from $299. We give you the price before we start."],
+      ["Can I post a dead MacBook to you for data recovery?", "Yes, from anywhere in Australia. Ring 02 4509 9248 first for the address and a job number. See <a href=\"/mail-in-mac-repair/\">mail-in MacBook repair</a>."]
     ],
     cases: caseList(["macbook-air-m1-2020-water-damage-data-recovery", "macbook-pro-13-2019-t2-chip-bridgeos-failure", "imac-27-2019-fusion-drive-failure-ssd-upgrade"]),
     related: ["macbook-water-damage-repair", "macbook-logic-board-repair", "macbook-ssd-upgrade"]
@@ -689,7 +690,8 @@ const products = [
       ["Is it worth fixing a charging port?", "Yes, if the rest of the Mac works. It costs far less than a new Mac."],
       ["How do I know if my charging port is damaged?", "The plug is loose, it only charges at certain angles, or one port works and another does not. A burnt smell or dark mark is a sign to stop using it."],
       ["Can you fix just one port?", "Often, yes. We fix the faulty port or chip and leave the working ones alone."],
-      ["My MacBook stops charging at 80%. Is the port broken?", "No. That is Optimised Battery Charging. macOS holds the charge at 80% to protect the battery."]
+      ["My MacBook stops charging at 80%. Is the port broken?", "No. That is Optimised Battery Charging. macOS holds the charge at 80% to protect the battery."],
+      ["My MacBook won't charge on any port. Is it the port?", "Often not. When no port charges with a good charger, the usual cause is a charging chip or a USB-C controller on the logic board. See our <a href=\"/macbook-not-charging/\">MacBook not charging guide</a>."]
     ],
     cases: caseList(["macbook-pro-16-2021-m1-max-no-charge-thunderbolt-repair", "macbook-pro-16-2019-liquid-damage-usb-c-repair"]),
     related: ["macbook-logic-board-repair", "macbook-battery-replacement", "macbook-water-damage-repair"]

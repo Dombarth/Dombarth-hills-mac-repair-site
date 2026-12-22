@@ -16,7 +16,7 @@ fullBleed: true
     <nav class="breadcrumb" aria-label="Breadcrumb"><a href="/">Home</a> › <a href="/shop/">Repairs</a> › <span>{{ g.name }}</span></nav>
     <div class="ph-grid">
       <div class="ph-main">
-        <span class="eyebrow">MacBook fault guide · Hills Mac Repair</span>
+        <span class="eyebrow">{{ g.eyebrow or "MacBook fault guide · Hills Mac Repair" }}</span>
         <h1>{{ g.h1 }}</h1>
         <div class="tldr" role="note" aria-label="Quick answer">
           <span class="tldr-label">TL;DR</span>
@@ -79,7 +79,7 @@ fullBleed: true
     <ul class="check-list">
       {% for s in g.stop %}<li>{{ s | safe }}</li>{% endfor %}
     </ul>
-    <p>Drop-off is at our Hills District workshop, by appointment. Too far away? <a href="/mail-in-mac-repair/">Post it in from anywhere in Australia</a>.</p>
+    <p>Drop-off is at our Hills District workshop, by appointment.{% if not g.noPost %} Too far away? <a href="/mail-in-mac-repair/">Post it in from anywhere in Australia</a>.{% endif %}</p>
   </section>
 
   <section class="pb-section" id="price">

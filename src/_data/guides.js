@@ -223,6 +223,110 @@ const guides = [
       ["Why is my MacBook stuck on the Apple logo after an update?", "The update did not finish, or the firmware was damaged while it ran. On 2018 to 2020 Intel MacBooks that is the T2 chip. We fixed one MacBook Pro 13\" 2019 this way for $350 and saved the files."],
       ["How much does it cost to fix a MacBook stuck on the Apple logo?", "A T2 or DFU revive is from $150, and a macOS reinstall is from $150. A logic board repair is from $249. The hands-on check is $150 and it is free if you go ahead."]
     ]
+  },
+  {
+    slug: "macbook-keeps-restarting",
+    name: "MacBook keeps restarting",
+    price: 249,
+    title: "MacBook Keeps Restarting by Itself: Causes and How to Fix It",
+    description: "MacBook keeps restarting by itself? Follow Apple's steps in order. If it still restarts, a hardware fault on the logic board is repaired from $249.",
+    h1: "MacBook Keeps Restarting? How to Get Out of a Restart Loop",
+    tldr: [
+      "<strong>A MacBook that keeps restarting usually has a software or accessory cause.</strong> Apple says most restarts come from software on the Mac or a device plugged into it.",
+      "Follow the steps below in order.",
+      "If it still restarts with nothing plugged in and a fresh macOS, the cause is hardware.",
+      "Real job: a MacBook Pro 15\" 2019 with random restarts, fixed at chip level for <strong>$550</strong>."
+    ],
+    checksTitle: "How to fix it, in order",
+    checksLead: "These are Apple's steps for a Mac that restarted because of a problem, with the quick ones first.",
+    steps: [
+      ["Install the updates", "Install every macOS and app update that is waiting."],
+      ["Remove the app macOS blames", "If the message after the restart names an app, move it to the Bin. Check with its maker for an update."],
+      ["Start in safe mode", "Start the Mac in safe mode. If it stops restarting there, the cause is software that loads at startup."],
+      ["Unplug everything", "Shut down and unplug every accessory. Use the Mac as normal. If the restarts stop, plug things back in one at a time to find the one at fault."],
+      ["Reinstall macOS", "If it still restarts, reinstall macOS from Recovery. Back up first if you can."],
+      ["Run Apple Diagnostics", "With everything unplugged, run Apple Diagnostics and write down any code it shows."]
+    ],
+    source: "Source: <a href=\"https://support.apple.com/en-au/102382\" rel=\"nofollow noopener\">Apple Support, If your Mac restarted because of a problem</a>, read on 22 December 2026.",
+    tells: [
+      ["A message names an app after the restart", "That app", "Remove it or update it."],
+      ["It stops restarting in safe mode", "Software that loads at startup", "Remove login items and extensions one at a time."],
+      ["It stops when everything is unplugged", "An accessory, hub or drive", "Replace the one at fault."],
+      ["It runs hot with loud fans before it restarts", "Heat", "<a href=\"/product/macbook-fan-cleaning/\">Overheating and fan clean</a>."],
+      ["It restarts with nothing plugged in, after a fresh macOS", "Hardware, often a part on the logic board", "<a href=\"/product/macbook-logic-board-repair/\">Logic board repair</a>."],
+      ["It started after a spill", "Corrosion on the board", "<a href=\"/product/macbook-water-damage-repair/\">Water damage repair</a>."]
+    ],
+    boardTitle: "When it is the logic board",
+    board: [
+      "<strong>If the Mac still restarts with nothing plugged in and a fresh copy of macOS, the cause is hardware.</strong> In the job below it was a graphics power fault on the logic board.",
+      "We find the failed part and replace it under the microscope. Apple replaces the whole board. " + FILES
+    ],
+    cases: [job("macbook-pro-15-2019-kernel-panic-gpu-repair", "MacBook Pro 15\" 2019: random restarts fixed at chip level for $550")],
+    stop: [
+      "It restarts with nothing plugged in, after you have reinstalled macOS.",
+      "Apple Diagnostics shows a code.",
+      "It started after a spill or a drop.",
+      "It restarts so often that you cannot back up. Tell us, and saving the files comes first."
+    ],
+    priceRows: [CHECK, ["Overheating and fan clean", "From $119"], ["macOS reinstall and setup", "From $150"], BOARD, ["Real job: MacBook Pro 15\" 2019, random restarts", "$550"]],
+    faqs: [
+      ["How do I get my Mac out of the restart loop?", "Hold the power button until it turns off, unplug every accessory and start it in safe mode. If it stays up, update macOS and remove the app or accessory at fault. If it still loops, reinstall macOS from Recovery."],
+      ["Why does my Mac keep restarting by itself?", "Apple says most restarts come from software on the Mac or a device plugged into it. If it happens with nothing plugged in and a fresh macOS, a hardware part has failed."],
+      ["Why is my MacBook turning on and off repeatedly?", "If it never reaches the desktop, it is a start-up fault: see our <a href=\"/macbook-stuck-on-apple-logo/\">Apple logo guide</a>. If it reaches the desktop and then restarts, follow the steps on this page."],
+      ["How much does it cost to fix a MacBook that keeps restarting?", "A macOS reinstall is from $150 and a fan clean is from $119. A logic board repair is from $249, and one MacBook Pro 15\" 2019 was fixed for $550. The hands-on check is $150 and it is free if you go ahead."]
+    ]
+  },
+  {
+    slug: "imac-not-turning-on",
+    name: "iMac not turning on",
+    eyebrow: "iMac fault guide · Hills Mac Repair",
+    noPost: true,
+    price: 449,
+    title: "iMac Won't Turn On: Fixes to Try First, Then Likely Causes",
+    description: "iMac not turning on? Try the power checks in order. If it is still dead, the cause is the power supply or the logic board. Board repair is from $449.",
+    h1: "iMac Not Turning On? Fixes to Try in Order",
+    tldr: [
+      "<strong>An iMac that won't turn on often has a power problem you can check yourself.</strong> Try the steps below in order.",
+      "If it is still dead, the cause is usually the power supply or the logic board. They are different repairs, so it is checked before anything is quoted.",
+      "Real jobs: an iMac 24\" M1 with power cuts was the power supply, not the board. An iMac 21.5\" 2017 graphics fault was fixed on the board for <strong>$450</strong>.",
+      "iMac and Mac mini logic board repair is <strong>from $449</strong>."
+    ],
+    checksTitle: "Fixes to try first, in order",
+    checksLead: "These are Apple's own checks for a Mac that does not turn on.",
+    steps: [
+      ["Check the power cable", "Make sure the cable is not damaged and is pushed firmly into the back of the iMac and into a power point that works. Try another power point."],
+      ["Hold the power button", "Hold the power button on the back for about 10 seconds, let go, then press it once."],
+      ["Unplug accessories", "Unplug everything except the keyboard and mouse, then try step 2 again."],
+      ["Look and listen", "If you hear the fan or a chime but the screen stays black, the iMac is turning on. The fault is with the picture, not the power."],
+      ["Reset the SMC on an Intel iMac", "Apple says this applies to Intel Macs only. Apple silicon iMacs do not need it. Apple's page has the steps for your model."]
+    ],
+    source: "Source: <a href=\"https://support.apple.com/en-au/102623\" rel=\"nofollow noopener\">Apple Support, If your Mac doesn't turn on</a>, read on 22 December 2026.",
+    tells: [
+      ["Nothing at all. No fan, no chime, no light", "The power cable, the power supply or the logic board", "It needs a hands-on check."],
+      ["It cuts out, or turns off by itself", "Often the power supply", "See the <a href=\"/repair-case-studies/imac-24-m1-2021-power-supply-failure/\">iMac 24\" M1 job</a>."],
+      ["Fan or chime, but a black screen", "The backlight or the screen", "See the <a href=\"/repair-case-studies/imac-27-2015-backlight-failure-repair/\">iMac 27\" 2015 job</a>."],
+      ["Lines or blocks, then it freezes", "A graphics fault on the board", "<a href=\"/product/imac-mac-mini-logic-board-repair/\">iMac logic board repair</a>."],
+      ["It died after a power cut or a spill", "The power supply or the board", "Leave it unplugged and ring us."]
+    ],
+    boardTitle: "Power supply or logic board?",
+    board: [
+      "<strong>A dead iMac is not always a dead logic board.</strong> The power supply is a separate part, and it fails too. We check it first, so you don't pay for a board repair you don't need.",
+      "If the fault is on the board, we find the failed part and replace it under the microscope."
+    ],
+    cases: [job("imac-24-m1-2021-power-supply-failure", "iMac 24\" M1: power cuts traced to the power supply, not the board"), job("imac-21-2017-gpu-failure-logic-board-repair", "iMac 21.5\" 2017: graphics fault fixed on the board for $450")],
+    stop: [
+      "There is no fan, no chime and no light after the checks.",
+      "It cuts out by itself.",
+      "It died after a power cut or a spill.",
+      "The files on it matter to you. Tell us, and saving them comes first."
+    ],
+    priceRows: [CHECK, ["iMac or Mac mini logic board repair", "From $449"], ["Real job: iMac 21.5\" 2017, graphics fault on the board", "$450"]],
+    faqs: [
+      ["How do you fix an iMac that won't turn on?", "Check the power cable and power point, hold the power button for about 10 seconds, and unplug every accessory. On an Intel iMac, reset the SMC. If it is still dead, the power supply or the logic board needs a hands-on check."],
+      ["How do I force my iMac to start?", "Hold the power button on the back for about 10 seconds, let go, then press it once."],
+      ["Is it the power supply or the logic board?", "It can be either. We check the power supply first. One iMac 24\" M1 that kept cutting out had a failed power supply, not a board fault."],
+      ["How much does it cost to fix an iMac that won't turn on?", "iMac logic board repair is from $449. A power supply fault is quoted after the check. The hands-on check is $150 and it is free if you go ahead."]
+    ]
   }
 ];
 
